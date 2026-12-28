@@ -15,4 +15,4 @@ const READY = [
   ["strzelecka-55:M35", "strzelecka-2"],
   ["awangarda-v:C4", "awangarda-3"],
 ];
-const M3D = "https://adrianknothe.github.io/adria-view/makieta/#start";
+const M3D = "https://adrianknothe.github.io/adria-view-makieta/#start";
